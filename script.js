@@ -85,5 +85,5 @@ function updateCountdown() {
 }
 updateCountdown();
 setInterval(updateCountdown, 1000);
-const inviteText = encodeURIComponent("Hi! Thank you for being part of Preethi's baby shower celebration on Wednesday, 23rd December 2026 at 2:00 PM, GH Party Hall, Banaswadi, Bengaluru. Sending love and blessings!");
+const inviteText = encodeURIComponent("Hi! Thank you for being part of Preethi's baby shower celebration on Wednesday, 23rd December 2026 at 1:00 PM, GH Party Hall, Banaswadi, Bengaluru. Sending love and blessings!");
 document.getElementById("rsvpButton").href = "https://wa.me/?text=" + inviteText;
